@@ -1,0 +1,13 @@
+{
+  "url": "https://sriveda-clinic.example.in/",
+  "state": "done",
+  "score": {"overall": 42, "grade": "Poor"},
+  "grade": "Poor",
+  "problems": [
+    {"id": "perf.lcp", "status": "fail", "detail": "Main content takes 7.8 s to appear on a phone.", "fix": "Compress the hero image and serve it as WebP; lazy-load images below the fold."},
+    {"id": "mobile.tap_targets", "status": "fail", "detail": "Buttons are too small and close together on mobile.", "fix": "Make buttons at least 48 px tall with space between them."},
+    {"id": "trust.contact", "status": "fail", "detail": "No phone number, WhatsApp button or address on the home page.", "fix": "Add a click-to-call number and a WhatsApp button in the header."},
+    {"id": "seo.meta_description", "status": "warn", "detail": "Home page has no meta description.", "fix": "Write a 150-character description with your service and city."},
+    {"id": "tech.https_mixed", "status": "warn", "detail": "Two images load over plain http.", "fix": "Serve every file over https."}
+  ]
+}

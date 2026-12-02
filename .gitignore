@@ -1,0 +1,9 @@
+# shared; each app also has its own .gitignore
+.env
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+data/
+_to_delete/
+evals/results/

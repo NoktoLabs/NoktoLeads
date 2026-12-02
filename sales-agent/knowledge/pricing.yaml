@@ -1,0 +1,51 @@
+# Price tiers the agent is allowed to quote. This file is the ONLY source of prices.
+#
+# status: draft      -> hidden from the agent (it hands the lead to you instead),
+#                       unless ALLOW_DRAFT_PRICES=1 for local testing.
+# status: confirmed  -> the agent may quote it to real leads.
+#
+# Jay: the draft numbers below come from quotes you've sent before (Raza Attars,
+# Afternine). Replace them with Nokto's real tiers, then flip each to `confirmed`.
+# Prices are in INR, starting prices ("from"). Anything bigger or custom = handoff.
+
+currency: INR
+services:
+  web_development:
+    label: Website
+    status: draft
+    tiers:
+      - name: Starter
+        price_from: 10000
+        includes: [up to 5 pages, mobile-first design, contact form and WhatsApp button, basic SEO setup]
+      - name: Business
+        price_from: 25000
+        includes: [up to 12 pages, custom design, animations, Google search setup, analytics]
+  ecommerce:
+    label: Online store
+    status: draft
+    tiers:
+      - name: Launch
+        price_from: 15000
+        includes: [Shopify store setup, theme customisation, up to 30 products, payments]
+      - name: Growth
+        price_from: 20000
+        includes: [everything in Launch, custom sections, up to 100 products, store SEO]
+      - name: Headless
+        price_from: 35000
+        includes: [custom Next.js front end on Shopify, fastest load times, full design freedom]
+  app_development:
+    label: Web or mobile app
+    status: draft
+    tiers: []          # always quoted after a call -> agent hands off
+  branding_design:
+    label: Branding and design
+    status: draft
+    tiers: []
+  ai_videos_ads:
+    label: AI videos and ads
+    status: draft
+    tiers: []
+  growth_consulting:
+    label: Growth and consulting
+    status: draft
+    tiers: []

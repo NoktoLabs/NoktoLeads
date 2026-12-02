@@ -1,0 +1,25 @@
+{
+  "lighthouseResult": {
+    "categories": {"performance": {"score": 0.42}},
+    "audits": {
+      "largest-contentful-paint": {"numericValue": 5320.4},
+      "cumulative-layout-shift": {"numericValue": 0.18},
+      "total-blocking-time": {"numericValue": 740},
+      "first-contentful-paint": {"numericValue": 2100},
+      "speed-index": {"numericValue": 6100},
+      "total-byte-weight": {"numericValue": 6400000},
+      "uses-webp-images": {
+        "title": "Serve images in next-gen formats", "score": 0.2,
+        "details": {"type": "opportunity", "overallSavingsMs": 1800}
+      },
+      "render-blocking-resources": {
+        "title": "Eliminate render-blocking resources", "score": 0.4,
+        "details": {"type": "opportunity", "overallSavingsMs": 950}
+      },
+      "unused-css-rules": {
+        "title": "Reduce unused CSS", "score": 1,
+        "details": {"type": "opportunity", "overallSavingsMs": 0}
+      }
+    }
+  }
+}

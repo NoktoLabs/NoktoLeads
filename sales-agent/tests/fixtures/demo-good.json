@@ -1,0 +1,10 @@
+{
+  "url": "https://kavya-bakes.example.in/",
+  "state": "done",
+  "score": {"overall": 81, "grade": "Good"},
+  "grade": "Good",
+  "problems": [
+    {"id": "seo.sitemap", "status": "warn", "detail": "No sitemap.xml found.", "fix": "Add a sitemap and submit it in Google Search Console."},
+    {"id": "perf.cls", "status": "warn", "detail": "The page layout jumps while loading on mobile.", "fix": "Set width and height on images and banners."}
+  ]
+}
